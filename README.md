@@ -6,7 +6,7 @@ Replication script for *Möbius transport on spheres* (García-Portugués and Ka
 
 ## Usage
 
-The replication script is `mobius_OT_app.R`. Run from the repository root, it prints the tables and LaTeX macros to the console. Set its `run_*` flags to `TRUE` to run the blocks. It uses the R packages `rotasym`, `polykde`, `DirStats`, `sphunif`, and `PmagDiR` (`pak::pak("edoardo-paleomag/PmagDiR")`), with the Ardo paleomagnetic directions from `PmagDiR` and the comet orbits from `sphunif`.
+The replication script is `mobius_OT_app.R`. Run from the repository root, it writes the figures to `img/` and prints the LaTeX tables and inline-number macros to the console. Set its `run_*` flags to `TRUE` to run the blocks. It uses the R packages `rotasym`, `polykde`, `DirStats`, `sphunif`, and `PmagDiR` (`pak::pak("edoardo-paleomag/PmagDiR")`), and the Ardo paleomagnetic directions `Ardo_PmagDiR` from `PmagDiR` and the comet orbits `comets` from `sphunif`.
 
 ## References
 
